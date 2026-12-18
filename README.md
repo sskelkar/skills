@@ -28,7 +28,7 @@ Get oriented in an unfamiliar repository in about five minutes. The map points y
 
 - **Overview** explains what the code does and where to start reading.
 - **Entry points** shows how work enters the system, from startup and public APIs to background jobs.
-- **Architecture map** connects a component diagram to the directories and symbols behind it.
+- **Architecture map** uses nested ASCII boxes to show where modules and key files live in the directory tree.
 
 The agent reads source files without running the project or changing the code. It returns the map in chat unless you ask it to save a copy.
 
