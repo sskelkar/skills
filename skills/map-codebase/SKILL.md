@@ -7,7 +7,7 @@ description: Map an unfamiliar repository or module so a developer knows where t
 
 Give a developer a map they can read in five minutes and use immediately in their IDE. Assume they know how to program and are new to this code.
 
-Map the current repository by default. If the user names a directory, package, or application, focus on that scope. Look outside it only to identify callers, registrations, or dependencies that explain its boundaries.
+Map the current repository by default. If the user names a directory, package, or application, focus on that scope. Within the repository, inspect surrounding code only for callers, registrations, or dependencies that explain those boundaries. If the requested scope cannot be located, ask for the path before mapping.
 
 Use read-only static inspection. Do not install dependencies, run project code, build, or execute tests. Return the map in conversation unless the user asks to save it.
 
@@ -28,9 +28,9 @@ In a few sentences, explain what the mapped code does, who or what uses it, and 
 
 ### Entry points
 
-Use a compact table with columns **Trigger or caller**, **Entry point**, and **Location**. Distinguish process startup from the ways work arrives after startup. For grouped entries, point to the file where the reader can find the full set, such as a router or export index.
+Use a compact table with columns **Trigger or caller**, **Entry point**, and **Location**. Distinguish process startup from the ways work arrives after startup. Use repository-relative paths. For grouped entries, point to the registration file or export index. If registrations are distributed, give representative locations and label the sample.
 
-State any significant coverage gaps here, including dynamic registration or areas sampled. If no executable or callable surface is evident, say so and identify how the contents are consumed when known.
+State any significant coverage gaps here, including dynamic registration or areas sampled. If no executable or callable surface is evident, replace the table with a sentence explaining how the contents are consumed when known.
 
 ### Architecture map
 
